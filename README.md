@@ -1,10 +1,4 @@
-# Local PDF Chatbot
-
-A simple chatbot that runs on your own computer. Chat with a local AI model, upload a small PDF and ask questions about it, or let the bot search the web for fresh information.
-
-<!-- After you run the app, take a screenshot, save it as docs/screenshot.png and remove this line's comment marks:
-![Screenshot](docs/screenshot.png)
--->
+# Local Chatbot
 
 ## Features
 
@@ -28,29 +22,6 @@ A simple chatbot that runs on your own computer. Chat with a local AI model, upl
 - Python 3.11 or newer
 - [Ollama](https://ollama.com/download), installed and running
 - A free [Tavily](https://tavily.com) API key for web search
-- About 8 GB RAM
-
-## Setup
-
-```bash
-# 1. Download the two models (one time)
-ollama pull qwen3.5:4b
-ollama pull qwen3-embedding:0.6b
-
-# 2. Create a virtual environment and install packages
-python -m venv venv
-venv\Scripts\activate          # Windows
-# source venv/bin/activate     # macOS / Linux
-pip install -r requirements.txt
-
-# 3. Add your Tavily key: copy .env.example to .env, then put your key inside
-#    TAVILY_API_KEY=your_key_here
-
-# 4. Start the app
-uvicorn main:app
-```
-
-Open **http://127.0.0.1:8000** in your browser. The API documentation is at `/docs`.
 
 ## How to use
 
