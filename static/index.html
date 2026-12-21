@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Chat</title>
+  <script>
+    // Opened by double-click? Go to the FastAPI server instead.
+    if (location.protocol === "file:") location.replace("http://127.0.0.1:8000");
+  </script>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav>
+    <button id="new-chat" type="button">+ New chat</button>
+    <h2>Old chats</h2>
+    <div id="threads"></div>
+  </nav>
+  <main>
+    <header><h1>Local Chat</h1></header>
+    <div id="messages" aria-live="polite"></div>
+    <div id="attached" aria-live="polite"></div>
+    <input id="file-input" type="file" accept=".pdf" hidden>
+    <form id="chat-form">
+      <button id="add-files" class="attach" type="button" title="Add PDF (up to 5 pages)" aria-label="Add PDF">📎</button>
+      <input id="input" placeholder="Type a message" aria-label="Message" autocomplete="off" required>
+      <button id="stop" type="button" hidden>Stop</button>
+      <button id="send">Send</button>
+    </form>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
