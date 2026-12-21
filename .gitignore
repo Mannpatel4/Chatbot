@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+cloudflared-windows-amd64.exe
+cloudflared-windows-amd64.msi
