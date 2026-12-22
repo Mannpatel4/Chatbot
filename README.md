@@ -40,8 +40,7 @@ The PDF is kept in memory only. After you restart the server, upload it again. C
 │   ├── index.html     Page
 │   ├── style.css      Design
 │   └── script.js      Chat, sidebar and upload logic
-├── requirements.txt
-└── .env.example
+└── requirements.txt
 ```
 
 To use another Ollama model, change the `model=` names at the top of `chatbot.py`.
